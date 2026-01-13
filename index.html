@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Trabajo DOM</title>
+</head>
+
+<body>
+
+    <h1>Ejercicios DOM</h1>
+
+    <!-- 1. REPETIR -->
+    <h2>1. Repetir</h2>
+    <label>Palabra: </label>
+    <input type="text" id="palabra">
+    <br><br>
+    <label>Cuántas veces? </label>
+    <input type="number" id="cantidad">
+    <br><br>
+    <button onclick="repetir()">REPETIR</button>
+    <p id="resultadoRepetir"></p>
+
+    <hr>
+
+    <!-- 2. APLICAR COLOR -->
+    <h2>2. Aplicar color</h2>
+    <label>Elija un color: </label>
+    <input type="color" id="color">
+    <br><br>
+    <button onclick="aplicarColor()">APLICAR</button>
+
+    <p id="textoColor">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique possimus incidunt ducimus officiis tempore
+        blanditiis sapiente perferendis non. Eligendi corrupti eveniet quae saepe eaque itaque labore fugiat tempora,
+        consequatur quam?
+    </p>
+
+    <hr>
+
+    <!-- 3. CALCULAR -->
+    <h2>3. Calcular</h2>
+    <label>Ingrese un número: </label>
+    <input type="number" id="num1">
+    <br><br>
+    <label>Ingrese otro número: </label>
+    <input type="number" id="num2">
+    <br><br>
+    <button onclick="calcular()">CALCULAR</button>
+    <div id="resultadoCalculo"></div>
+
+    <hr>
+
+    <!-- 4. INVERTIR -->
+    <h2>4. Invertir texto</h2>
+    <label>Ingrese algo: </label>
+    <input type="text" id="textoInvertir">
+    <br><br>
+    <button onclick="invertir()">INVERTIR</button>
+    <p id="resultadoInvertir"></p>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
